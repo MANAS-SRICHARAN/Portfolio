@@ -1,0 +1,59 @@
+#om_con{
+	border-style: solid;
+	border-width: 10px;
+	border-color: black;
+	margin-left: 20%;
+	margin-right:20%;
+	margin-top: 3%;
+	width: 70%;
+	height:100%;
+	display: grid;
+	grid-template-columns: 100%;
+}
+
+#first_con{
+	display: grid;
+	grid-template-columns: 20% 80%;
+	align-items: center;
+
+}
+
+.nav_collection{
+	margin-left: 130px;
+	display:grid;
+	grid-template-columns: 25% 25% 25% 25%;
+	text-decoration: None;
+}
+
+a{
+	text-decoration: None;
+}
+h3{
+	padding: 0px;
+	margin:0px;
+	text-align: center;
+}
+
+#img_manas{
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+	object-fit: cover;
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+#second_con{
+	display: grid;
+	grid-template-columns: 50% 50%;
+	align-items: center;
+	align-content: center;
+	justify-items: center;
+	justify-content: center;
+
+}
+
+.sec_con_bor{
+	padding: 3px;
+	border:2px solid #000;
+	border-radius: 15px;
+}
